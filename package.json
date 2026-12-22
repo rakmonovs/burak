@@ -5,13 +5,14 @@
   "main": "src/server.ts",
   "scripts": {
     "start": "ts-node --compiler-options '{\"module\":\"CommonJS\"}' src/server.ts",
-    "start:dev": "TS_NODE_COMPILER_OPTIONS='\u007b\"module\":\"CommonJS\"\u007d' nodemon --watch src --ext ts,json --exec ts-node src/server.ts",
+    "start:dev": "TS_NODE_COMPILER_OPTIONS='{\"module\":\"CommonJS\"}' nodemon --watch src --ext ts,json --exec ts-node src/server.ts",
     "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "MIT",
   "license": "ISC",
   "dependencies": {
+    "dotenv": "^16.0.0",
     "moment": "^2.29.4"
   },
   "devDependencies": {
