@@ -7,19 +7,20 @@
 // MASALAN: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, {number: 2, square: 4}, {number: 3, square: 9}];
 
 
-
-// getSquareNumbers funksiyasi raqamlar arrayini qabul qiladi.
 function getSquareNumbers(numbers: number[]) {
-	// map arraydagi har bir raqamni navbatma-navbat oladi.
 	return numbers.map((number) => ({
-		// Har bir objectga asl raqamni number xususiyati qilib qo'shadi.
 		number: number,
-		// Raqamni o'ziga ko'paytirib, kvadratini square xususiyatiga yozadi.
 		square: number * number,
-	})); // Yaratilgan objectlar arrayini qaytaradi.
+	})); 
 }
 console.log(getSquareNumbers([1, 2, 3]));
 
-// 
+
+// getSquareNumbers — funksiyaning nomi.
+// numbers: number[] — funksiyaga raqamlar arrayi beriladi.
+// map() — arraydagi har bir raqamni bittadan ko‘rib chiqyapti...
+// Har bir raqam uchun object yaratilyabdi : number ichida raqamning o‘zi yozilyapti va uning  square ichida esa kvadrati yoziladi.
+// Oxirida shu objectlar yangi array bo‘lib qaytyapti /\/\/\
+
 
 console.log("HELLO WORLD");
